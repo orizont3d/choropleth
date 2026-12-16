@@ -1,0 +1,61 @@
+{
+  "name": "@orizont3d/choropleth",
+  "version": "0.1.0",
+  "description": "Correct, accessible choropleth data: classification, perceptual color ramps with contrast and color-blind checks, legend model, number parsing. Independent of any map library.",
+  "keywords": [
+    "choropleth",
+    "classification",
+    "jenks",
+    "color-ramp",
+    "oklab",
+    "accessibility",
+    "maplibre",
+    "map",
+    "gis",
+    "orizont"
+  ],
+  "homepage": "https://github.com/orizont3d/choropleth#readme",
+  "bugs": {
+    "url": "https://github.com/orizont3d/choropleth/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/orizont3d/choropleth.git"
+  },
+  "license": "MIT",
+  "author": "Alexa Cristina (MapTheClouds)",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./maplibre": {
+      "types": "./dist/maplibre.d.ts",
+      "import": "./dist/maplibre.js"
+    }
+  },
+  "files": [
+    "dist",
+    "THIRD_PARTY.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^5.1.2"
+  }
+}
